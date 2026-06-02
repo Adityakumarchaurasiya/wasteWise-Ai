@@ -1,0 +1,16 @@
+[
+  {
+    "id": "_43jy21p0y",
+    "name": "Aditya Test",
+    "email": "aditya@test.com",
+    "password": "$2b$10$/XvjjWAirXyAXuBZw76JB.fVKktNX6YckPp8dmIEG1b7FfkQm0U.q",
+    "createdAt": "2026-05-24T06:23:56.066Z"
+  },
+  {
+    "id": "_yd3aq3ewz",
+    "name": "Aditya kumar",
+    "email": "adityakumar583ak@gmail.com",
+    "password": "$2b$10$LAcUrtGs.IzQV0kxNDEntuQknmZ8GCG.OGCQKMrW7MaPuh/4U7VcW",
+    "createdAt": "2026-05-24T07:09:10.570Z"
+  }
+]
